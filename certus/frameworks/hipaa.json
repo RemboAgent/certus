@@ -1,0 +1,48 @@
+{
+  "industry": "dental_medical",
+  "regulation": "HIPAA",
+  "description": "Health Insurance Portability and Accountability Act retention rules",
+  "default_retention_years": 6,
+  "rules": [
+    {
+      "record_type": "patient_record",
+      "retention_years": 6,
+      "note": "Medical records must be retained 6 years from creation or last use. State law may require longer."
+    },
+    {
+      "record_type": "consent_form",
+      "retention_years": 6,
+      "note": "Authorization forms retained 6 years per HIPAA Privacy Rule."
+    },
+    {
+      "record_type": "imaging",
+      "retention_years": 6,
+      "note": "X-rays and diagnostic images — 6 years minimum, some states require longer for minors."
+    },
+    {
+      "record_type": "insurance_claim",
+      "retention_years": 7,
+      "note": "Billing records and insurance claims — 7 years for Medicare/Medicaid compliance."
+    },
+    {
+      "record_type": "employee_record",
+      "retention_years": 7,
+      "note": "Employment records including payroll — 7 years post-termination."
+    },
+    {
+      "record_type": "financial_record",
+      "retention_years": 7,
+      "note": "General financial records — 7 years for IRS compliance."
+    },
+    {
+      "record_type": "audit_log",
+      "retention_years": 6,
+      "note": "HIPAA requires audit logs retained 6 years."
+    },
+    {
+      "record_type": "general_document",
+      "retention_years": 3,
+      "note": "General operational documents — 3 years default."
+    }
+  ]
+}

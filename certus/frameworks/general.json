@@ -1,0 +1,38 @@
+{
+  "industry": "general",
+  "regulation": "IRS / CCPA / GDPR basics",
+  "description": "General small business retention baseline",
+  "default_retention_years": 5,
+  "rules": [
+    {
+      "record_type": "financial_record",
+      "retention_years": 7,
+      "note": "IRS recommends 7 years for tax-related financial records."
+    },
+    {
+      "record_type": "employee_record",
+      "retention_years": 7,
+      "note": "7 years post-termination covers most federal and state requirements."
+    },
+    {
+      "record_type": "invoice",
+      "retention_years": 7,
+      "note": "Invoices and receipts — 7 years for tax compliance."
+    },
+    {
+      "record_type": "contract",
+      "retention_years": 7,
+      "note": "Contracts — retain 7 years after expiration."
+    },
+    {
+      "record_type": "correspondence",
+      "retention_years": 3,
+      "note": "General business correspondence — 3 years."
+    },
+    {
+      "record_type": "general_document",
+      "retention_years": 3,
+      "note": "General documents — 3 years default."
+    }
+  ]
+}

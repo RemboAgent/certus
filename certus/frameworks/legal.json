@@ -1,0 +1,43 @@
+{
+  "industry": "legal",
+  "regulation": "State Bar / ABA Model Rules",
+  "description": "Law firm client file and record retention guidelines",
+  "default_retention_years": 7,
+  "rules": [
+    {
+      "record_type": "client_file",
+      "retention_years": 7,
+      "note": "Closed client files — 7 years post-matter-close is a common state bar minimum. Verify by jurisdiction."
+    },
+    {
+      "record_type": "contract",
+      "retention_years": 7,
+      "note": "Contracts and agreements — retain 7 years after expiration."
+    },
+    {
+      "record_type": "correspondence",
+      "retention_years": 7,
+      "note": "Client correspondence — 7 years post-matter-close."
+    },
+    {
+      "record_type": "financial_record",
+      "retention_years": 7,
+      "note": "Trust account and billing records — 7 years per most state bar rules."
+    },
+    {
+      "record_type": "employee_record",
+      "retention_years": 7,
+      "note": "Employment records — 7 years post-termination."
+    },
+    {
+      "record_type": "invoice",
+      "retention_years": 7,
+      "note": "Billing invoices — 7 years for tax and audit purposes."
+    },
+    {
+      "record_type": "general_document",
+      "retention_years": 5,
+      "note": "General operational documents — 5 years default."
+    }
+  ]
+}
